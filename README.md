@@ -2,7 +2,7 @@ Terraform Provider
 ==================
 
 > **This is Neolution's fork of [wgebis/terraform-provider-mailgun](https://github.com/wgebis/terraform-provider-mailgun),**
-> published as [`neolution-ch/mailgun`](https://registry.terraform.io/providers/neolution-ch/mailgun/).
+> published as [`collana-solutions/mailgun`](https://registry.terraform.io/providers/collana-solutions/mailgun/).
 > It carries upstream pull requests that are not released yet:
 >
 > - [#82](https://github.com/wgebis/terraform-provider-mailgun/pull/82): a transient API error while polling a delete no longer counts as a successful deletion
